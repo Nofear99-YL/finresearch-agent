@@ -1,0 +1,131 @@
+:root {
+  /* 金融研究主题：深绿 / 米白 / 灰 */
+  --fr-green: #1c5a45;
+  --fr-green-dark: #14402f;
+  --fr-green-light: #e7f0ea;
+  --fr-cream: #f6f4ee;
+  --fr-card: #ffffff;
+  --fr-gray: #6b7280;
+  --fr-gray-light: #e5e7eb;
+  --fr-text: #1f2937;
+  --fr-danger: #b3261e;
+  --fr-warn: #b45309;
+  --el-color-primary: #1c5a45;
+  --el-color-primary-light-3: #4c8069;
+  --el-color-primary-light-5: #7ba592;
+  --el-color-primary-light-7: #adc8bb;
+  --el-color-primary-light-8: #c7dbd1;
+  --el-color-primary-light-9: #e7f0ea;
+  --el-color-primary-dark-2: #14402f;
+  --el-border-radius-base: 6px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#app {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+}
+
+body {
+  background: var(--fr-cream);
+  color: var(--fr-text);
+  font-family: 'PingFang SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif;
+  font-size: 14px;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: var(--fr-green);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.page-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px 16px 48px;
+}
+
+.card {
+  background: var(--fr-card);
+  border: 1px solid var(--fr-gray-light);
+  border-radius: 8px;
+  padding: 16px 20px;
+}
+
+.card + .card {
+  margin-top: 16px;
+}
+
+.card-title {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--fr-green-dark);
+  margin: 0 0 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.section-gap {
+  margin-top: 16px;
+}
+
+.muted {
+  color: var(--fr-gray);
+  font-size: 12px;
+}
+
+.text-right {
+  text-align: right;
+}
+
+/* Element Plus 细节微调 */
+.el-table {
+  --el-table-header-bg-color: #f0f3ef;
+  --el-table-header-text-color: #374151;
+  --el-table-border-color: var(--fr-gray-light);
+}
+
+.el-card {
+  --el-card-border-color: var(--fr-gray-light);
+}
+
+/* 状态点 */
+.dot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  margin-right: 6px;
+}
+
+.dot-ok { background: #2f855a; }
+.dot-run { background: #d97706; animation: pulse 1.2s infinite; }
+.dot-fail { background: var(--fr-danger); }
+.dot-idle { background: #9ca3af; }
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.35; }
+}
+
+/* 简易 markdown 渲染 */
+.md-body { line-height: 1.75; color: #334155; }
+.md-body h2 { font-size: 17px; color: var(--fr-green-dark); margin: 18px 0 8px; border-bottom: 1px solid var(--fr-gray-light); padding-bottom: 6px; }
+.md-body h3 { font-size: 15px; color: var(--fr-green-dark); margin: 14px 0 6px; }
+.md-body p { margin: 6px 0; }
+.md-body table { border-collapse: collapse; width: 100%; margin: 10px 0; font-size: 13px; }
+.md-body th, .md-body td { border: 1px solid var(--fr-gray-light); padding: 6px 10px; text-align: left; }
+.md-body th { background: #f0f3ef; }
+.md-body blockquote { border-left: 3px solid var(--fr-green); margin: 10px 0; padding: 6px 12px; background: var(--fr-green-light); color: #374151; }
+.md-body li { margin: 3px 0; }

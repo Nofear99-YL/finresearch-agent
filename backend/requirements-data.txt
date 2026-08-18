@@ -1,0 +1,3 @@
+# Optional real data sources (need token/network; fallback to Mock automatically if missing)
+tushare>=1.4.0
+akshare>=1.14.0

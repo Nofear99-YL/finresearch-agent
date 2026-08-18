@@ -1,0 +1,29 @@
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+pytest-cache-files-*
+.coverage
+htmlcov/
+
+# ---------- Node / 前端 ----------
+node_modules/
+dist/
+.npm-cache/
+*.local
+
+# ---------- 数据与密钥 ----------
+data/*.db
+data/*.db-*
+data/tmp/
+.env
+.env.local
+
+# ---------- IDE ----------
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
